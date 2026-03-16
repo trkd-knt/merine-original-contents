@@ -1,0 +1,10 @@
+docker-compose.yml
+scripts/
+docs/
+contents/sample/
+contents/tutorial/
+
+!.gitignore
+
+!/contents/original/
+!/contents/original/**

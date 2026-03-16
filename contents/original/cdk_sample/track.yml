@@ -1,0 +1,39 @@
+type: coding
+title: AWS CDK Multi Environment Architecture
+allowNewFile: false
+test: sh test/run_tests.sh
+editable:
+  - stacks/web-stack.ts
+  - stacks/api-stack.ts
+  - stacks/db-stack.ts
+readonly:
+  - README.md
+  - answer.md
+  - package.json
+  - tsconfig.json
+  - jest.config.js
+  - cdk.json
+  - src/index.ts
+  - stacks/index.ts
+  - stacks/types.ts
+  - test/run_tests.sh
+  - test/verify_requirements.js
+  - test/stack.test.js
+  - test/__snapshots__/stack.test.js.snap
+main: 
+  - stacks/index.ts
+solutions:
+  - stacks/db-stack.ts:solution/db-stack.ts
+  - stacks/web-stack.ts:solution/web-stack.ts
+  - stacks/api-stack.ts:solution/api-stack.ts
+testcases:
+  open: 2
+  secret: 2
+initialize:
+  commands:
+    - npm install
+envConf:
+  imageName: nodejs
+evaluationPoint:
+  アーキテクチャ理解: Web/API/DB分離スタックを維持して実装できる
+  環境別運用: feature環境と通常環境でDB設定を正しく分岐できる
